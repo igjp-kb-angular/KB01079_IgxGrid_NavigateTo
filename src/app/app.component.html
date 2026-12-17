@@ -1,0 +1,7 @@
+
+<igx-grid #grid1 [data]="localData"
+        [primaryKey]="pKey">
+  <igx-column *ngFor="let col of columns" [field]="col"></igx-column>
+</igx-grid>
+<button (click)="goTop()">先頭行へ移動</button>
+<button (click)="goBottom()">最終行へ移動</button>
