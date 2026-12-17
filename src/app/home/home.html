@@ -1,0 +1,11 @@
+<div style="max-width: 900px; padding: 24px; margin: auto; display: flex; flex-direction: column; gap: 24px">
+  <igx-grid #grid1 [data]="localData()" [primaryKey]="pKey" [autoGenerate]="false" height="400px">
+    @for (col of columns; track col) {
+      <igx-column [field]="col"></igx-column>
+    }
+  </igx-grid>
+  <div style="display: flex; gap: 8px">
+    <button (click)="goTop()">先頭行へ移動</button>
+    <button (click)="goBottom()">最終行へ移動</button>
+  </div>
+</div>
